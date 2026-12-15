@@ -6,6 +6,7 @@ import Home from './Home.jsx'
 import Documentations from './Documentations.jsx'
 import Ecole from './Ecole.jsx'
 import Entreprise from './Entreprise.jsx'
+import ParcoursScolaire from './ParcoursScolaire.jsx'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <nav>
           <Link to="/">Home</Link> | {" "}
           <Link to="/documentations">Documentations</Link> | {" "}
+          <Link to="/parcours-scolaire">ParcoursScolaire</Link> | {" "}
         </nav>
 
         <Routes>
@@ -21,6 +23,7 @@ function App() {
           <Route path='/documentations' element={<Documentations />} />
           <Route path='/ecole' element={<Ecole />} />
           <Route path='/entreprise' element={<Entreprise />} />
+          <Route path='/parcours-scolaire' element={<ParcoursScolaire />} />
         </Routes>
       </BrowserRouter>
     </>
