@@ -207,3 +207,31 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+.parcours-scolaire {
+  margin: 100px;
+  display: flex;
+  flex-direction: column;
+}
+
+.parcours-scolaire-left-card {
+  align-self: flex-start;
+  text-align: start;
+  border-right: 1px solid black;
+  width: 50%;
+}
+
+.parcours-scolaire-right-card {
+  align-self: flex-end;
+  text-align: end;
+  border-right: 1px solid black;
+  width: 50%;
+}
+
+.parcours-scolaire-card-content {
+  padding: 100px 0;
+}
+
+.parcours-scolaire-title {
+  margin-bottom: 100px;
+}
