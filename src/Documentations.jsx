@@ -16,7 +16,7 @@ function Documentations() {
 
             <div>
                 <Link to="/ecole">Projets école</Link>
-                <br /><a href="#">Projets entreprise</a>
+                <br /><Link to="/entreprise">Projets entreprise</Link>
             </div>
         </>
     )
