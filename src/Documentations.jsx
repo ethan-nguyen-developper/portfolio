@@ -9,6 +9,8 @@ function Documentations() {
                     <br /><a href="#">Télécharger mon tableau de synthèse en version modifiable</a>
                 </div>
             </div>
+
+            <hr />
         </>
     )
 }

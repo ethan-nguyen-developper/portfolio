@@ -209,7 +209,7 @@ body {
 }
 
 .parcours {
-  margin: 100px;
+  padding: 100px;
   display: flex;
   flex-direction: column;
 }
@@ -262,4 +262,8 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+
+.projets-scolaires {
+  padding: 100px 0;
 }

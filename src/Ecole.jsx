@@ -1,7 +1,7 @@
 function Ecole() {
     return (
         <>
-            <div id="projets-scolaires">
+            <div id="projets-scolaires" className="projets-scolaires">
                 <h1>Durant les 2 années de BTS SIO, nous avons</h1>
                 <h1>réalisés 3 projets différents pour répondre aux</h1>
                 <h1>besoins de notre client M2L</h1>
@@ -32,6 +32,8 @@ function Ecole() {
                     <br /><a href="#">Doc4</a>
                 </div>
             </div>
+
+            <hr />
         </>
     )
 }
