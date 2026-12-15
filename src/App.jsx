@@ -13,7 +13,7 @@ import Veilles from './Veilles.jsx'
 function App() {
   return (
     <>
-      <header>
+      <header className='header'>
         <a href="#accueil">Accueil</a> | {" "}
         <a href="#parcours-scolaire">Parcours scolaire</a> | {" "}
         <a href="#parcours-professionnel">Parcours professionnel</a> | {" "}
@@ -23,15 +23,18 @@ function App() {
         <a href="#veilles-technologiques">Veilles technologiques</a>
       </header>
 
-      <Home />
-      <ParcoursScolaire />
-      <ParcoursProfessionnel />
-      <Documentations />
-      <Ecole />
-      <Entreprise />
-      <Veilles />
+      <main>
+        <Home />
+        <ParcoursScolaire />
+        <ParcoursProfessionnel />
+        <Documentations />
+        <Ecole />
+        <Entreprise />
+        <Veilles />
+      </main>
+      
 
-      <footer>
+      <footer className='footer'>
         <p>&copy; Ethan Nguyen 2026</p>
       </footer>
     </>
