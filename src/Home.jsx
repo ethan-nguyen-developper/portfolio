@@ -2,11 +2,9 @@ function Home() {
     return (
         <>
             <div id="accueil" className="accueil">
-                <h1>Bienvenue sur mon portfolio</h1>
-                <p>Nguyen Ethan</p>
+                <h1 className="accueil-text">Bienvenue sur mon portfolio</h1>
+                <p>Ethan Nguyen</p>
             </div>
-
-            <hr />
         </>
     )
 }
