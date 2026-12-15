@@ -30,6 +30,10 @@ function App() {
       <Ecole />
       <Entreprise />
       <Veilles />
+
+      <footer>
+        <p>&copy; Ethan Nguyen 2026</p>
+      </footer>
     </>
   )
 }
