@@ -1,6 +1,6 @@
 import './App.css'
 
-import { BrowserRouter, Link, Routes, Route } from 'react-router-dom'
+// import { BrowserRouter, Link, Routes, Route } from 'react-router-dom'
 
 import Home from './Home.jsx'
 import Documentations from './Documentations.jsx'
@@ -12,7 +12,7 @@ import ParcoursProfessionnel from './ParcoursProfessionnel.jsx'
 function App() {
   return (
     <>
-      <BrowserRouter>
+      {/* <BrowserRouter>
         <nav>
           <Link to="/">Home</Link> | {" "}
           <Link to="/documentations">Documentations</Link> | {" "}
@@ -28,7 +28,14 @@ function App() {
           <Route path='/parcours-scolaire' element={<ParcoursScolaire />} />
           <Route path='/parcours-professionnel' element={<ParcoursProfessionnel />} />
         </Routes>
-      </BrowserRouter>
+      </BrowserRouter> */}
+
+      <Home />
+      <ParcoursScolaire />
+      <ParcoursProfessionnel />
+      <Documentations />
+      <Ecole />
+      <Entreprise />
     </>
   )
 }
