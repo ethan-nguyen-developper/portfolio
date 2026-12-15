@@ -14,13 +14,13 @@ function App() {
   return (
     <>
       <header className='header'>
-        <a href="#accueil">Accueil</a> | {" "}
-        <a href="#parcours-scolaire">Parcours scolaire</a> | {" "}
-        <a href="#parcours-professionnel">Parcours professionnel</a> | {" "}
-        <a href="#tableau-de-synthèse">Tableau de synthèse</a> | {" "}
-        <a href="#projets-scolaires">Projets scolaires</a> | {" "}
-        <a href="#projets-professionnels">Projets professionnels</a> | {" "}
-        <a href="#veilles-technologiques">Veilles technologiques</a>
+        <a href="#accueil" className='header-link'>Accueil</a>
+        <a href="#parcours-scolaire" className='header-link'>Parcours scolaire</a>
+        <a href="#parcours-professionnel" className='header-link'>Parcours professionnel</a>
+        <a href="#tableau-de-synthèse" className='header-link'>Tableau de synthèse</a>
+        <a href="#projets-scolaires" className='header-link'>Projets scolaires</a>
+        <a href="#projets-professionnels" className='header-link'>Projets professionnels</a>
+        <a href="#veilles-technologiques" className='header-link'>Veilles technologiques</a>
       </header>
 
       <main>
