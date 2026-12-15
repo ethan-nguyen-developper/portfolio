@@ -1,4 +1,4 @@
-function Ecole() {
+function Entreprise() {
     return (
         <>
             <h1>Mes projets professionnels...</h1>
@@ -6,4 +6,4 @@ function Ecole() {
     )
 }
 
-export default Ecole
+export default Entreprise
