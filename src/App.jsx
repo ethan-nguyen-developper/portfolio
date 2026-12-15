@@ -35,7 +35,8 @@ function App() {
       
 
       <footer className='footer'>
-        <p>&copy; Ethan Nguyen 2026</p>
+        <p>&copy;</p>
+        <p className='footer-copyright-content'>Ethan Nguyen 2026</p>
       </footer>
     </>
   )
