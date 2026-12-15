@@ -1,7 +1,9 @@
 function Entreprise() {
     return (
         <>
-            <h1>Mes projets professionnels...</h1>
+            <div id="projets-professionnels">
+                <h1>Mes projets professionnels...</h1>
+            </div>
         </>
     )
 }
