@@ -1,7 +1,7 @@
 function Documentations() {
     return (
         <>
-            <div id="tableau-de-synthèse">
+            <div id="tableau-de-synthèse" className="tableau-de-synthèse">
                 <h1>Veuillez trouver le "tableau de synthèse"</h1>
 
                 <div>
