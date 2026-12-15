@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function Documentations() {
     return (
         <>
@@ -13,7 +15,7 @@ function Documentations() {
             <h2>Mes réalisations</h2>
 
             <div>
-                <a href="#">Projets école</a>
+                <Link to="/ecole">Projets école</Link>
                 <br /><a href="#">Projets entreprise</a>
             </div>
         </>
