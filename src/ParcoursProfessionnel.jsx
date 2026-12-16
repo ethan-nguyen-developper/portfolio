@@ -5,7 +5,7 @@ function ParcoursScolaire() {
                 <h1 className="parcours-title">Parcours Professionnel</h1>
 
                 <div className="parcours-left-card">
-                    <div className="parcours-left-card-content">
+                    <div className="parcours-card-content">
                         <h1 className="parcours-card-text">Stage</h1>
                         <h2 className="parcours-card-text">Thales</h2>
                         <h3>2022</h3>
@@ -14,7 +14,7 @@ function ParcoursScolaire() {
                 </div>
 
                 <div className="parcours-right-card">
-                    <div className="parcours-right-card-content">
+                    <div className="parcours-card-content">
                         <h1 className="parcours-card-text">Stage</h1>
                         <h2 className="parcours-card-text">Eno Events</h2>
                         <h3>2026</h3>
@@ -23,7 +23,7 @@ function ParcoursScolaire() {
                 </div>
 
                 <div className="parcours-left-card">
-                    <div className="parcours-left-card-content">
+                    <div className="parcours-card-content">
                         <h1 className="parcours-card-text">Alternance</h1>
                         <h2 className="parcours-card-text">Eno Events</h2>
                         <h3>2026 - aujourd'hui</h3>
@@ -31,8 +31,6 @@ function ParcoursScolaire() {
                     </div>
                 </div>
             </div>
-
-            <hr />
         </>
     )
 }
