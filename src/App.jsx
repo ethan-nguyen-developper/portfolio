@@ -2,15 +2,15 @@ import './App.css'
 
 // import { BrowserRouter, Link, Routes, Route } from 'react-router-dom'
 
-import Home from './Home.jsx'
-import CV from './CV.jsx'
+import Accueil from './Accueil.jsx'
 import APropos from './APropos.jsx'
-import Documentations from './Documentations.jsx'
-import Ecole from './Ecole.jsx'
-import Entreprise from './Entreprise.jsx'
+import CV from './CV.jsx'
 import ParcoursScolaire from './ParcoursScolaire.jsx'
 import ParcoursProfessionnel from './ParcoursProfessionnel.jsx'
-import Veilles from './Veilles.jsx'
+import TableauDeSynthese from './TableauDeSynthese.jsx'
+import ProjetsScolaires from './ProjetsScolaires.jsx'
+import ProjetsProfessionnels from './ProjetsProfessionnels.jsx'
+import VeillesTechnologiques from './VeillesTechnologiques.jsx'
 
 function App() {
   return (
@@ -28,15 +28,15 @@ function App() {
       </header>
 
       <main>
-        <Home />
-        <CV />
+        <Accueil />
         <APropos />
+        <CV />
         <ParcoursScolaire />
         <ParcoursProfessionnel />
-        <Documentations />
-        <Ecole />
-        <Entreprise />
-        <Veilles />
+        <TableauDeSynthese />
+        <ProjetsScolaires />
+        <ProjetsProfessionnels />
+        <VeillesTechnologiques />
       </main>
       
 
