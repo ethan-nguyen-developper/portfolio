@@ -17,7 +17,7 @@ function App() {
         <a href="#accueil" className='header-link'>Accueil</a>
         <a href="#parcours-scolaire" className='header-link'>Parcours scolaire</a>
         <a href="#parcours-professionnel" className='header-link'>Parcours professionnel</a>
-        <a href="#tableau-de-synthèse" className='header-link'>Tableau de synthèse</a>
+        <a href="#tableau-de-synthese" className='header-link'>Tableau de synthèse</a>
         <a href="#projets-scolaires" className='header-link'>Projets scolaires</a>
         <a href="#projets-professionnels" className='header-link'>Projets professionnels</a>
         <a href="#veilles-technologiques" className='header-link'>Veilles technologiques</a>
