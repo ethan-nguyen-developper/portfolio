@@ -238,6 +238,28 @@ body {
   font-family: "Pixelify Sans", sans-serif;
 }
 
+.a-propos {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.a-propos-title {
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+.cv {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cv-title {
+  font-family: "Pixelify Sans", sans-serif;
+}
+
 .parcours {
   padding-top: 100px;
   display: flex;

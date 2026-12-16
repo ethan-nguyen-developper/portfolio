@@ -3,6 +3,8 @@ import './App.css'
 // import { BrowserRouter, Link, Routes, Route } from 'react-router-dom'
 
 import Home from './Home.jsx'
+import CV from './CV.jsx'
+import APropos from './APropos.jsx'
 import Documentations from './Documentations.jsx'
 import Ecole from './Ecole.jsx'
 import Entreprise from './Entreprise.jsx'
@@ -15,6 +17,8 @@ function App() {
     <>
       <header className='header'>
         <a href="#accueil" className='header-link'>Accueil</a>
+        <a href="#a-propos" className='header-link'>A propos</a>
+        <a href="#cv" className='header-link'>CV</a>
         <a href="#parcours-scolaire" className='header-link'>Parcours scolaire</a>
         <a href="#parcours-professionnel" className='header-link'>Parcours professionnel</a>
         <a href="#tableau-de-synthese" className='header-link'>Tableau de synthèse</a>
@@ -25,6 +29,8 @@ function App() {
 
       <main>
         <Home />
+        <CV />
+        <APropos />
         <ParcoursScolaire />
         <ParcoursProfessionnel />
         <Documentations />
