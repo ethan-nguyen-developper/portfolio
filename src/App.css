@@ -302,7 +302,22 @@ body {
 }
 
 .projets-scolaires {
-  padding: 100px 0;
+  padding-top: 100px;
+}
+
+.projets-scolaires-text {
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+.projets-scolaires-link {
+  text-decoration: none;
+  color: white;
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+.projets-scolaires-link:hover {
+  background-color: rgb(0 100 0);
+  border: 5px rgb(0 255 0) solid;
 }
 
 .projets-professionnels {
