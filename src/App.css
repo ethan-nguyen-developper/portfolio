@@ -323,15 +323,21 @@ body {
 .projets-professionnels {
   height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+
+.projets-professionnels-title {
+  font-family: "Pixelify Sans", sans-serif;
 }
 
 .veilles-technologiques {
   height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+
+.veilles-technologiques-title {
+  font-family: "Pixelify Sans", sans-serif;
 }
