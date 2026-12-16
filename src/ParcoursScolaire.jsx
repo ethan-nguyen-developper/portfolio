@@ -7,14 +7,15 @@ function ParcoursScolaire() {
                 <div className="parcours-left-card">
                     <div className="parcours-card-content">
                         <h1 className="parcours-card-text">Brevet</h1>
-                        <h2 className="parcours-card-text">Colège Anatole France</h2>
+                        <h2 className="parcours-card-text">Collège Anatole France</h2>
                         <h3>2018-2022</h3>
                     </div>
                 </div>
 
                 <div className="parcours-right-card">
                     <div className="parcours-card-content">
-                        <h1 className="parcours-card-text">Baccalauréat Général</h1>
+                        <h1 className="parcours-card-text">Baccalauréat</h1>
+                        <h1 className="parcours-card-text">Général</h1>
                         <h2 className="parcours-card-text">Lycée Sonia Delaunay</h2>
                         <h3>2022-2025</h3>
                         <h4>spécialités : maths, physique-chimie et SES</h4>

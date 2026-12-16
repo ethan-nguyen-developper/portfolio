@@ -241,10 +241,12 @@ body {
   padding-top: 100px;
   display: flex;
   flex-direction: column;
+  font-family: "Pixelify Sans", sans-serif;
 }
 
 .parcours-title {
   margin-bottom: 100px;
+  font-family: "Pixelify Sans", sans-serif;
 }
 
 .parcours-left-card {
@@ -273,6 +275,7 @@ body {
 
 .parcours-card-text {
   color: black;
+  font-family: "Pixelify Sans", sans-serif;
 }
 
 .tableau-de-synthèse {
