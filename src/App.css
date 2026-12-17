@@ -273,44 +273,44 @@ body {
 }
 
 .parcours {
-  padding-top: 100px;
+  padding: 100px;
   display: flex;
-  flex-direction: column;
-  font-family: "Pixelify Sans", sans-serif;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "Rationale", sans-serif;
 }
 
 .parcours-title {
   margin-bottom: 100px;
-  font-family: "Pixelify Sans", sans-serif;
+  text-decoration: underline;
+  font-family: "Goldman", sans-serif;
 }
 
-.parcours-left-card {
-  align-self: flex-start;
-  text-align: start;
-  border-right: solid black 1vw;
-  width: 50%;
-  box-sizing: border-box;
+.parcours-titles {
+  font-family: "Goldman", sans-serif;
 }
 
-.parcours-right-card {
-  align-self: flex-end;
-  text-align: end;
-  border-left: solid black 1vw;
+.parcours-subtitles {
+  font-family: "Rationale", sans-serif;
+}
+
+.parcours-scolaire,
+.parcours-professionnel {
   width: 50%;
 }
 
 .parcours-card-content {
-  border: solid black 5px;
-  margin: 0 100px;
-  background-color: white;
-  color: black;
-  padding: 10px;
-  box-shadow: 10px 10px 0 black;
+  text-align: start;
+  border: 1px white solid;
+  border-radius: 10px;
+  margin: 50px;
+  height: 600px;
+  padding: 50px;
 }
 
-.parcours-card-text {
-  color: black;
-  font-family: "Pixelify Sans", sans-serif;
+.parcours-card-content:hover {
+  border: 1px rgb(0 255 255) solid;
 }
 
 .tableau-de-synthese {
