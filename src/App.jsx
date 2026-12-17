@@ -12,15 +12,13 @@ function App() {
   return (
     <>
       <header className='header'>
-        <nav>
-          <a href="#accueil" className='header-link'>EN</a>
+          <a href="#accueil" className='header-title'>EN</a>
           <a href="#a-propos" className='header-link'>A propos</a>
           <a href="#cv" className='header-link'>CV</a>
           <a href="#parcours" className='header-link'>Parcours</a>
           <a href="#tableau-de-synthese" className='header-link'>Tableau de synthèse</a>
           <a href="#projets" className='header-link'>Projets</a>
           <a href="#veilles-technologiques" className='header-link'>Veilles technologiques</a>
-        </nav>
       </header>
 
       <main>
@@ -36,7 +34,7 @@ function App() {
 
       <footer className='footer'>
         <p>&copy;</p>
-        <p className='footer-copyright-content'>Ethan Nguyen 2026</p>
+        <p className='footer-content'>Ethan Nguyen 2026</p>
       </footer>
     </>
   )
