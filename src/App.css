@@ -410,12 +410,63 @@ body {
 }
 
 .veilles-technologiques {
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  padding: 100px;
+  font-family: "Rationale", sans-serif;
 }
 
 .veilles-technologiques-title {
-  font-family: "Pixelify Sans", sans-serif;
+  margin-bottom: 100px;
+  text-decoration: underline;
+  font-family: "Goldman", sans-serif;
+}
+
+.veilles-technologiques-titles {
+  font-family: "Goldman", sans-serif;
+}
+
+.veilles-technologiques-subtitles {
+  font-family: "Rationale", sans-serif;
+}
+
+.veilles-technologiques-content {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.veilles-technologiques-card-content {
+  text-align: start;
+  border: 1px white solid;
+  border-radius: 10px;
+  margin: 50px;
+  height: 700px;
+  padding: 50px;
+  width: 20%;
+}
+
+.veilles-technologiques-card-content:hover {
+  border: 1px rgb(0 255 255) solid;
+}
+
+.veilles-technologiques-links {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+}
+
+.veilles-technologiques-link {
+  text-decoration: none;
+  color: rgb(200 200 200);
+  border-left: 1px transparent solid;
+
+}
+
+.veilles-technologiques-link:hover {
+  color: white;
+  border-left: 1px rgb(0 255 255) solid;
+}
+
+.veilles-technologiques-presentation {
+  padding-top: 50px;
 }
