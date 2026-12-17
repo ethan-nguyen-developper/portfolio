@@ -240,12 +240,13 @@ body {
   height: 100vh;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
-  font-family: "Pixelify Sans", sans-serif;
+  font-family: "Rationale", sans-serif;
 }
 
-.accueil-text { 
-  font-family: "Pixelify Sans", sans-serif;
+.accueil-title {
+  font-family: "Goldman", sans-serif;
 }
 
 .a-propos {
