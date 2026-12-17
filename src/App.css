@@ -470,3 +470,40 @@ body {
 .veilles-technologiques-presentation {
   padding-top: 50px;
 }
+
+.cv {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cv-title {
+  font-family: "Goldman", sans-serif;
+  text-decoration: underline;
+  margin-bottom: 50px;
+}
+
+.cv-links {
+  display: flex;
+  flex-direction: column;
+  border: 1px white solid;
+  padding: 100px 300px;
+  border-radius: 10px;
+  font-family: "Rationale", sans-serif;
+}
+
+.cv-links:hover {
+  border: 1px rgb(0 255 255) solid;
+}
+
+.cv-link {
+  text-decoration: none;
+  color: rgb(200 200 200);
+}
+
+.cv-link:hover {
+  text-decoration: underline rgb(0 255 255);
+  color: white;
+}
