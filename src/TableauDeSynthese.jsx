@@ -1,16 +1,16 @@
-function Documentations() {
+function TableauDeSynthese() {
     return (
         <>
             <div id="tableau-de-synthese" className="tableau-de-synthese">
-                <h1 className="tableau-de-synthese-title">Veuillez trouver le "tableau de synthèse"</h1>
+                <h1 className="tableau-de-synthese-title">Tableau de synthèse</h1>
 
-                <div>
-                    <a href="#" className="tableau-de-synthese-link">Visualiser mon tableau de synthèse en pdf</a>
-                    <br /><a href="#" className="tableau-de-synthese-link">Télécharger mon tableau de synthèse en version modifiable</a>
-                </div>
+                <ul className="tableau-de-synthese-links">
+                    <li><a href="/tableau-de-synthese/ethan-nguyen-tableau-de-synthese.pdf" className="tableau-de-synthese-link">Visionner le tableau de synthèse</a></li>
+                    <li><a href="/tableau-de-synthese/ethan-nguyen-tableau-de-synthese.xlsx" className="tableau-de-synthese-link">Télécharger la version modifiable</a></li>
+                </ul>
             </div>
         </>
     )
 }
 
-export default Documentations
+export default TableauDeSynthese
