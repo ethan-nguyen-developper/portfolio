@@ -93,7 +93,7 @@ function Projets() {
                     <div className="projets-card-content">
                         <h1 className="projets-titles">Play In Paris</h1>
                         <h2 className="projets-subtitles">Eno Events</h2>
-                        <h3>7 Septembre - 27 Novembre 2026</h3>
+                        <h3>7 Septembre - 23 Octobre 2026</h3>
 
                         <div className="projets-links">
                             <a href="https://www.play-in-paris.fr/" className="projets-link" target="_blank">Lien vers le site</a>
