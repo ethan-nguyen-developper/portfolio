@@ -410,7 +410,7 @@ body {
 }
 
 .veilles-technologiques {
-  padding: 100px;
+  padding: 100px 0;
   font-family: "Rationale", sans-serif;
 }
 
@@ -439,10 +439,9 @@ body {
   text-align: start;
   border: 1px white solid;
   border-radius: 10px;
-  margin: 50px;
-  height: 700px;
-  padding: 50px;
-  width: 20%;
+  margin: 10px;
+  padding: 30px;
+  width: 25%;
 }
 
 .veilles-technologiques-card-content:hover {
@@ -452,7 +451,7 @@ body {
 .veilles-technologiques-links {
   display: flex;
   flex-direction: column;
-  margin-top: 50px;
+  margin: 50px 0;
 }
 
 .veilles-technologiques-link {
@@ -465,10 +464,6 @@ body {
 .veilles-technologiques-link:hover {
   color: white;
   border-left: 1px rgb(0 255 255) solid;
-}
-
-.veilles-technologiques-presentation {
-  padding-top: 50px;
 }
 
 .cv {
