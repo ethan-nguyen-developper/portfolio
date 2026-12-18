@@ -8,8 +8,9 @@ function Projets() {
 
                 <div className="projets-scolaire">
                     <div className="projets-card-content">
-                        <h1 className="projets-titles">AP 1 (Création d'une</h1>
-                        <h1 className="projets-titles">entreprise fictive,</h1>
+                        <h1 className="projets-titles">AP 1 (Création</h1>
+                        <h1 className="projets-titles">d'une entreprise</h1>
+                        <h1 className="projets-titles">fictive,</h1>
                         <h1 className="projets-titles">"Infinitech")</h1>
                         <h2 className="projets-subtitles">20/10/2025-19/12/2025</h2>
 
@@ -27,9 +28,11 @@ function Projets() {
                     </div>
 
                     <div className="projets-card-content">
-                        <h1 className="projets-titles">AP 2 (Répondre aux</h1>
-                        <h1 className="projets-titles">besoins d'évolutions</h1>
-                        <h1 className="projets-titles">d'un client, "M2L")</h1>
+                        <h1 className="projets-titles">AP 2 (Répondre</h1>
+                        <h1 className="projets-titles">aux besoins</h1>
+                        <h1 className="projets-titles">d'évolutions</h1>
+                        <h1 className="projets-titles">d'un client,</h1>
+                        <h1 className="projets-titles">"M2L")</h1>
                         <h2 className="projets-subtitles">05/01/2026-03/04/2026</h2>
 
                         <div className="projets-links">
@@ -41,8 +44,10 @@ function Projets() {
                     </div>
 
                     <div className="projets-card-content">
-                        <h1 className="projets-titles">AP 3 (Développer une</h1>
-                        <h1 className="projets-titles">application web, "M2L")</h1>
+                        <h1 className="projets-titles">AP 3</h1>
+                        <h1 className="projets-titles">(Développer une</h1>
+                        <h1 className="projets-titles">application web,</h1>
+                        <h1 className="projets-titles">"M2L")</h1>
                         <h2 className="projets-subtitles">En cours</h2>
                         <div className="projets-links">
                             <a href="https://github.com/ethan-nguyen-developper/m2l" className="projets-link" target="_blank">Lien vers le repository sur Github</a>
@@ -52,7 +57,8 @@ function Projets() {
 
                 <div className="projets-professionnel">
                     <div className="projets-card-content">
-                        <h1 className="projets-titles">Site de stockage</h1>
+                        <h1 className="projets-titles">Site de</h1>
+                        <h1 className="projets-titles">stockage</h1>
                         <h2 className="projets-subtitles">Eno Events</h2>
                         <h3>27 Avril - 26 Juin 2026</h3>
 
@@ -74,7 +80,8 @@ function Projets() {
                     </div>
 
                     <div className="projets-card-content">
-                        <h1 className="projets-titles">Summer Games Tour</h1>
+                        <h1 className="projets-titles">Summer Games</h1>
+                        <h1 className="projets-titles">Tour</h1>
                         <h2 className="projets-subtitles">Eno Events</h2>
                         <h3>27 Avril - 26 Juin 2026</h3>
 
