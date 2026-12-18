@@ -8,7 +8,8 @@ function ParcoursScolaire() {
 
                 <div className="parcours-scolaire">
                     <div className="parcours-card-content">
-                        <h1 className="parcours-titles">Baccalauréat Général</h1>
+                        <h1 className="parcours-titles">Baccalauréat</h1>
+                        <h1 className="parcours-titles">Général</h1>
                         <h2 className="parcours-subtitles">Lycée Sonia Delaunay</h2>
                         <h3>2022 - 2025</h3>
 
@@ -30,8 +31,9 @@ function ParcoursScolaire() {
                     </div>
 
                     <div className="parcours-card-content">
-                        <h1 className="parcours-titles">BTS Services</h1>
-                        <h1 className="parcours-titles">Informatiques aux</h1>
+                        <h1 className="parcours-titles">BTS Services </h1>
+                        <h1 className="parcours-titles">Informatiques </h1>
+                        <h1 className="parcours-titles">aux </h1>
                         <h1 className="parcours-titles">Organisations</h1>
                         <h2 className="parcours-subtitles">IPSSI Saint-Quentin-en-Yvelines</h2>
                         <h3>En cours</h3>
@@ -62,8 +64,8 @@ function ParcoursScolaire() {
 
                 <div className="parcours-professionnel">
                     <div className="parcours-card-content">
-                        <h1 className="parcours-titles">Stage de première</h1>
-                        <h1 className="parcours-titles">année</h1>
+                        <h1 className="parcours-titles">Stage de</h1>
+                        <h1 className="parcours-titles">première année</h1>
                         <h2 className="parcours-subtitles">Eno Events</h2>
                         <h3>27 Avril - 26 Juin 2026</h3>
 
