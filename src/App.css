@@ -210,13 +210,13 @@ body {
   text-decoration: none;
   color: white;
   font-size: xx-large;
-  margin-right: 200px;
+  margin-right: 100px;
 }
 
 .header-link {
+  padding: 50px;
   text-decoration: none;
   color: rgb(200 200 200);
-  padding: 50px;
 }
 
 .header-link:hover {
