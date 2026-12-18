@@ -5,7 +5,7 @@ function CV() {
                 <h1 className="cv-title">CV</h1>
 
                 <ul className="cv-links">
-                    <li><a href="/ethan-nguyen-cv.pdf" className="cv-link">Visionner le CV</a></li>
+                    <li><a href="/ethan-nguyen-cv.pdf" className="cv-link" target="_blank">Visionner le CV</a></li>
                 </ul>
             </div>
         </>
